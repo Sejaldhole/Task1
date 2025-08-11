@@ -15,7 +15,7 @@ It is built with **HTML, CSS, and JavaScript** to create a clean and visually ap
 - JavaScript
 
 ## Project Structure
-Portfolio/
+``` Portfolio/
 │
 ├── index.html # Home page
 ├── projects.html # Projects showcase
@@ -23,6 +23,7 @@ Portfolio/
 ├── style.css # Main stylesheet
 ├── images/ # Project and background images
 └── README.md # Project documentation
+```
 
 
 **Live Website:** [Click here to view](https://Sejaldhole.github.io/Task1/)
